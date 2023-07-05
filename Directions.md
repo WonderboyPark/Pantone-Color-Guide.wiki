@@ -1,5 +1,3 @@
-Welcome to the Pantone-Color-Guide wiki!
-
 The purpose of this app is to help customer service advise potential customers on what inks the pantone color will need for specific stocks. 
 
 Directions:
